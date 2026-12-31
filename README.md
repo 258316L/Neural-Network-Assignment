@@ -14,7 +14,7 @@ Code: the authors’ implementation, https://github.com/singhgautam/steve (branc
 
 | Setting | Value |
 |---|---|
-| Training videos | 1000 |
+| Training videos | 700 (of 1000 downloaded) |
 | Input size | 64×64 (downloaded at 128×128) |
 | Slots | 11 |
 | Batch size | 24 |
